@@ -38,7 +38,7 @@ const handleSubmit = async (e) => {
             <Navbar />
 
             <section id="home">
-                <h1>Welcome to Kryptos Technologies</h1>
+                <h1>Welcome to Kryptos Technologies!</h1>
                 <p>
                     We provide innovative technology solutions
                     to help businesses grow.
